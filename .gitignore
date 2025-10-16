@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+venv*/
+ENV/
+.env
+
+# SQLite DB (optional - only if you don't want to upload it)
+*.db
