@@ -23,6 +23,5 @@ API runs at: http://127.0.0.1:5000
 - `test_requests.py` – basic test client
 - `README.md` – this file
 
-## Resume lines (copy-paste)
-- Built a RESTful Flask API with CRUD endpoints and SQLite persistence; created Postman tests and README.
-- Implemented input validation, JSON responses, and automated DB initialization for zero-setup demo.
+
+
