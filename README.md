@@ -1,38 +1,28 @@
-\# Flask CRUD API (Books)
-
-
+# Flask CRUD API (Books)
 
 Simple Flask REST API for basic CRUD operations using SQLite.
 
+## Features
+- GET /books -> list all books
+- GET /books/<id> -> get one book
+- POST /books -> add a book (JSON: title, author, price)
+- PUT /books/<id> -> update a book
+- DELETE /books/<id> -> delete a book
 
+## Setup (local)
+1. python -m venv venv
+2. .\venv\Scripts\Activate.ps1  # on Windows PowerShell
+3. pip install -r requirements.txt
+4. python app.py
 
-\## Setup
+API runs at: http://127.0.0.1:5000
 
-1\. python -m venv venv
+## Files
+- `app.py` – Flask app and DB init
+- `requirements.txt` – dependencies
+- `test_requests.py` – basic test client
+- `README.md` – this file
 
-2\. .\\venv\\Scripts\\Activate.ps1
-
-3\. pip install -r requirements.txt
-
-4\. python app.py
-
-
-
-API runs at http://127.0.0.1:5000
-
-
-
-\## Endpoints
-
-\- GET  /books
-
-\- GET  /books/<id>
-
-\- POST /books (JSON: title, author, price)
-
-\- PUT  /books/<id> (JSON: title, author, price)
-
-\- DELETE /books/<id>
-
-
-
+## Resume lines (copy-paste)
+- Built a RESTful Flask API with CRUD endpoints and SQLite persistence; created Postman tests and README.
+- Implemented input validation, JSON responses, and automated DB initialization for zero-setup demo.
